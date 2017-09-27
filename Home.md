@@ -1,1 +1,1 @@
-Welcome to the Licence3DotNet wiki!
+Welcome to the License3DotNet wiki!
